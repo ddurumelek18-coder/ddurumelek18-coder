@@ -32,5 +32,5 @@ Computer Engineering undergraduate focused on **Systems Programming**, **Backend
 ### Connect
 
 - **GitHub:** [@ddurumelek18-coder](https://github.com/ddurumelek18-coder)
-- **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com)
-- **Email:** `your.email@example.com`
+- **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com/in/mduru-ce/)
+- **Email:** `ddurumelek18@gmail.com`
