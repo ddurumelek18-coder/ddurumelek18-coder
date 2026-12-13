@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Duru
 
-<!--
-**ddurumelek18-coder/ddurumelek18-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering undergraduate focused on **Systems Programming**, **Backend Architecture**, and **Scalable Software Design**. I enjoy building low-level, zero-dependency engines from scratch to understand how concurrency, memory management, and data structures behave under the hood.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+
+| Project | Description | Core Concepts |
+| :--- | :--- | :--- |
+| **[c-threadpool-scheduler](https://github.com/ddurumelek18-coder/c-threadpool-scheduler)** | Deadlock-safe POSIX thread pool and millisecond-precision delayed task scheduler written in C11. | `pthreads`, O(log n) Min-Heap, Condition Variables, Monotonic Clocks, Self-Deadlock Prevention |
+| **[c-2d-physics-engine](https://github.com/ddurumelek18-coder/c-2d-physics-engine)** | Modular 2D rigid-body physics engine in C11 with a double-buffered 60 FPS Win32 GDI sandbox. | Semi-Implicit Euler, Impulse Resolution, Coulomb Friction, AABB & Circle Collisions, Win32 GDI |
+
+---
+
+### Tech Stack & Core Competencies
+
+- **Languages:** `C (C11)` · `C#` · `Python` · `SQL`
+- **Systems & Concurrency:** Multithreading (`pthread`), Synchronization Primitives, Memory Management, Win32 API
+- **Backend & Data:** Relational Database Design, Algorithms & Data Structures, System Design
+- **Tools & Environment:** `GCC / MinGW-w64` · `Make` · `Git` · `Linux / Windows` · `Visual Studio Code`
+
+---
+
+### Current Focus
+
+- Designing concurrent, low-overhead backend services and scalable system components.
+- Strengthening foundational engineering skills in operating systems, computer architecture, and network protocols.
+
+---
+
+### Connect
+
+- **GitHub:** [@ddurumelek18-coder](https://github.com/ddurumelek18-coder)
+- **LinkedIn:** [linkedin.com/in/your-profile](https://www.linkedin.com)
+- **Email:** `your.email@example.com`
